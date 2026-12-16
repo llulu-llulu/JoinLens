@@ -2,11 +2,11 @@
 
 **为什么 3 万个企业年度，合表后变成了近 5 万行？** 合表镜在合并之前预测行数，把重复匹配和漏配拆开计算，并把异常定位到原始记录。支持 DeepSeek Harness、离线浏览器和命令行。
 
-[下载离线工作台](https://github.com/llulu-llulu/JoinLens/releases/download/v1.0.0/JoinLens.html) · [DeepSeek Harness 插件](https://github.com/llulu-llulu/JoinLens/releases/download/v1.0.0/dsh-plugin-joinlens-1.0.0.tgz) · [40 秒演示](media/JoinLens-demo.mp4) · [两页项目介绍](media/JoinLens-guide.pdf)
+[下载离线工作台 ZIP](https://github.com/llulu-llulu/JoinLens/raw/refs/tags/v1.0.0/downloads/JoinLens-offline-1.0.0.zip) · [DeepSeek Harness 插件](https://github.com/llulu-llulu/JoinLens/raw/refs/tags/v1.0.0/downloads/dsh-plugin-joinlens-1.0.0.tgz) · [40 秒演示](https://github.com/llulu-llulu/JoinLens/raw/refs/tags/v1.0.0/media/JoinLens-demo.mp4) · [两页项目介绍](https://github.com/llulu-llulu/JoinLens/blob/v1.0.0/media/JoinLens-guide.pdf)
 
-![合表镜工作台。合成案例中财务主表有 30,500 行，左连接专利申请表后预计有 49,800 行，其中 500 组多对多匹配。](media/workbench.png)
+![合表镜工作台。合成案例中财务主表有 30,500 行，左连接专利申请表后预计有 49,800 行，其中 500 组多对多匹配。](https://raw.githubusercontent.com/llulu-llulu/JoinLens/refs/tags/v1.0.0/media/workbench.png)
 
-> 内置示例均为合成数据。下载 HTML 后在浏览器本地打开即可试用。程序不会向外部上传表格或修改源文件。
+> 内置示例均为合成数据。下载 ZIP 后解压，双击其中的 `JoinLens.html` 即可试用。程序不会向外部上传表格或修改源文件。
 
 ## 先用一分钟看懂结果
 
@@ -18,7 +18,7 @@
 
 ## 在 DeepSeek Harness 里使用
 
-已用 `@deepseek-ai/dsh@0.3.0-rc.3`、Node.js 24.22.3、pnpm 11.28.5 验证。插件安装会修改所选配置。已装好这两个命令时，在本目录执行以下命令。
+已用 `@deepseek-ai/dsh@0.3.0-rc.3`、Node.js 24.22.3、pnpm 11.28.5 验证。插件安装会修改所选配置。已装好这两个命令时，在包含 `package.json` 的项目目录中执行以下命令。
 
 ```sh
 dsh plugin --profile web add .
