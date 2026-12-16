@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.mp4 binary
+*.pdf binary
+*.tgz binary
+*.zip binary
+/vendor/* -text linguist-vendored
+/JoinLens.html -text linguist-generated

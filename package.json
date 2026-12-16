@@ -1,0 +1,33 @@
+{
+  "name": "dsh-plugin-joinlens",
+  "version": "1.0.0",
+  "description": "合表镜 · 企业面板数据合并前的样本量与匹配诊断",
+  "type": "commonjs",
+  "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "lib",
+    "vendor",
+    "cli.js",
+    "examples",
+    "docs",
+    "web",
+    "scripts",
+    "tests",
+    "JoinLens.html"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.*",
+    "build": "node scripts/build.js",
+    "demo": "node cli.js --demo"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

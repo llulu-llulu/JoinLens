@@ -1,0 +1,3 @@
+- insert:
+    - id: joinlens
+      name: dsh-plugin-joinlens

@@ -1,0 +1,19 @@
+# Local work, exported data, and operating system files
+node_modules/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+data/
+outputs/
+*.xlsx
+*.xls
+*.csv
+*.tsv
+!examples/*.csv
+!examples/*.tsv
